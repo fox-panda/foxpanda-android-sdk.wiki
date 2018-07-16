@@ -1,7 +1,7 @@
 ## Getting Started
 Follow the steps below to get your Android application ready to receive pushes.
 
-1. Include the following Maven repository URL in project's ### build.gradle:
+1. Include the following Maven repository URL in project's build.gradle:
 
 > ### build.gradle
 ````
@@ -15,7 +15,7 @@ Follow the steps below to get your Android application ready to receive pushes.
 
 ````
 
-2. Add foxpanda and android support library dependencies into your application's ### build.gradle:
+2. Add foxpanda and android support library dependencies into your application's build.gradle:
 
 > ### build.gradle
 ````
