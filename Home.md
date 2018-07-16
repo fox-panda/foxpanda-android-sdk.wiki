@@ -47,6 +47,27 @@ implementation 'com.github.fox-panda:foxpanda-android-sdk:v1.0'
 
 ![](https://s3-us-west-2.amazonaws.com/foxpanda-documentavion/documentation/android/Screen+Shot+2018-07-16+at+12.54.18+PM.png)
 
+9. Add this line to your build.gradle (Module: app)
+
+````
+buildConfigField("String", "FIREBASE_APP_KEY",firebaseAppKey)
+
+````
+![](https://s3-us-west-2.amazonaws.com/foxpanda-documentavion/documentation/android/Screen+Shot+2018-07-16+at+1.22.41+PM.png)
+
+10. Add Cloud Messaging server key to gradle.properties:
+
+````
+firebaseAppKey="Your Firebase Server Key"
+
+````
+
+![](https://s3-us-west-2.amazonaws.com/foxpanda-documentavion/documentation/android/Screen+Shot+2018-07-16+at+1.27.56+PM.png)
+
+
+
+
+
 
 
 
