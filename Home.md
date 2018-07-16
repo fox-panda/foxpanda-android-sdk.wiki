@@ -35,3 +35,19 @@ implementation 'com.github.fox-panda:foxpanda-android-sdk:v1.0'
 
 ![](https://s3-us-west-2.amazonaws.com/foxpanda-documentavion/documentation/android/Screen+Shot+2018-07-13+at+7.25.32+PM.png)
 
+6. Goto Firebase Console > Project Setting > Android apps > Download google-services.json:
+
+![](https://s3-us-west-2.amazonaws.com/foxpanda-documentavion/documentation/android/Screen+Shot+2018-07-16+at+12.53.42+PM.png)
+
+7. Add google-services.json file inside Android Studio > Project Structure > app directory:
+
+![](https://s3-us-west-2.amazonaws.com/foxpanda-documentavion/documentation/android/Screen+Shot+2018-07-16+at+12.52.38+PM.png)
+
+8 . Goto Firebase Console > Project Setting > Cloud Messaging > Copy Server Key
+
+![](https://s3-us-west-2.amazonaws.com/foxpanda-documentavion/documentation/android/Screen+Shot+2018-07-16+at+12.54.18+PM.png)
+
+
+
+
+
