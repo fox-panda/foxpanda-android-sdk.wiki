@@ -63,10 +63,67 @@ firebaseAppKey="Your Firebase Server Key"
 ![](https://s3-us-west-2.amazonaws.com/foxpanda-documentavion/documentation/android/Screen+Shot+2018-07-16+at+1.27.56+PM.png)
 
 
+***
+SDK setup completed !!! Time to add some code into your MainAcitivity.class
+***
+
+1. Create Application Class 
+
+````
+public  class MyApplication : Application() {
+
+    companion object {
+        var instance = MyApplication()
 
 
+    }
 
+    override fun onCreate() {
+        super.onCreate()
+        instance = this
+    }
 
+    internal fun instance(): MyApplication {
+        return instance
+    }
+}
 
+````
 
+2. Add Your Application Class to your Manifest.xml
 
+````
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="demo.app.foxpandademo">
+
+    <application
+        android:name=".MyApplication" //replace MyApplication with your Application Class Name
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+        <activity
+            android:name=".ScrollingActivity"
+            android:label="@string/app_name"
+            android:theme="@style/AppTheme.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
+````
+
+3. Initialize FoxPanda SDK inside onCreate Function in MainActivity.class
+
+````
+ FoxPanda.initialize(this)
+ AppBackgroundHelper.init(MyApplication.instance,this)
+````
+ 
