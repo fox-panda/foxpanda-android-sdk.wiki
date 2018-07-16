@@ -51,7 +51,6 @@ implementation 'com.github.fox-panda:foxpanda-android-sdk:v1.0'
 
 ````
 buildConfigField("String", "FIREBASE_APP_KEY",firebaseAppKey)
-
 ````
 ![](https://s3-us-west-2.amazonaws.com/foxpanda-documentavion/documentation/android/Screen+Shot+2018-07-16+at+1.22.41+PM.png)
 
@@ -59,7 +58,6 @@ buildConfigField("String", "FIREBASE_APP_KEY",firebaseAppKey)
 
 ````
 firebaseAppKey="Your Firebase Server Key"
-
 ````
 
 ![](https://s3-us-west-2.amazonaws.com/foxpanda-documentavion/documentation/android/Screen+Shot+2018-07-16+at+1.27.56+PM.png)
